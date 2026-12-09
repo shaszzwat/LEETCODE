@@ -1,41 +1,29 @@
 class Solution {
 public:
     bool matchReplacement(string s, string sub, vector<vector<char>>& mappings) {
-        unordered_map<char,vector<char>> mpp;
+        unordered_map<char, unordered_set<char>> allowed;
 
-        for(int i=0;i<mappings.size();i++){
-            mpp[mappings[i][0]].push_back(mappings[i][1]);
+        for (const auto& mapping : mappings) {
+            allowed[mapping[0]].insert(mapping[1]);
         }
 
-        for(int i=0;i<=s.size()-sub.size();i++){
-            int l=0;
+        int n = s.size();
+        int m = sub.size();
 
-            while(l<sub.size()){
-                if(s[i+l]==sub[l]){
-                    l++;
-                    continue;
-                }
+        for (int start = 0; start <= n - m; start++) {
+            bool valid = true;
 
-                bool flag=false;
+            for (int j = 0; j < m; j++) {
+                char c = sub[j];
+                char actual = s[start + j];
 
-                if(mpp.find(sub[l]) != mpp.end()){
-                    for(auto it:mpp[sub[l]]){
-                        if(it==s[i+l]){
-                            flag=true;
-                            break;
-                        }
-                    }
-                }
-
-                if(flag){
-                    l++;
-                }
-                else{
+                if (actual != c && !allowed[c].count(actual)) {
+                    valid = false;
                     break;
                 }
             }
 
-            if(l==sub.size()){
+            if (valid) {
                 return true;
             }
         }
