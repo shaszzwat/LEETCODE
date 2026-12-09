@@ -60,6 +60,7 @@
 | [1235-maximum-profit-in-job-scheduling](https://github.com/shaszzwat/LEETCODE/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/shaszzwat/LEETCODE/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/shaszzwat/LEETCODE/tree/main/1288-remove-covered-intervals/) | Medium |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/shaszzwat/LEETCODE/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [1298-maximum-candies-you-can-get-from-boxes](https://github.com/shaszzwat/LEETCODE/tree/main/1298-maximum-candies-you-can-get-from-boxes/) | Hard |
 | [1301-number-of-paths-with-max-score](https://github.com/shaszzwat/LEETCODE/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1331-rank-transform-of-an-array](https://github.com/shaszzwat/LEETCODE/tree/main/1331-rank-transform-of-an-array/) | Easy |
@@ -519,6 +520,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/shaszzwat/LEETCODE/tree/main/1162-as-far-from-land-as-possible/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/shaszzwat/LEETCODE/tree/main/1254-number-of-closed-islands/) | Medium |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/shaszzwat/LEETCODE/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [1301-number-of-paths-with-max-score](https://github.com/shaszzwat/LEETCODE/tree/main/1301-number-of-paths-with-max-score/) | Hard |
 | [1905-count-sub-islands](https://github.com/shaszzwat/LEETCODE/tree/main/1905-count-sub-islands/) | Medium |
 | [2017-grid-game](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2017-grid-game/) | Medium |
@@ -739,6 +741,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/1091-shortest-path-in-binary-matrix/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/shaszzwat/LEETCODE/tree/main/1162-as-far-from-land-as-possible/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/shaszzwat/LEETCODE/tree/main/1254-number-of-closed-islands/) | Medium |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/shaszzwat/LEETCODE/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [1298-maximum-candies-you-can-get-from-boxes](https://github.com/shaszzwat/LEETCODE/tree/main/1298-maximum-candies-you-can-get-from-boxes/) | Hard |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/shaszzwat/LEETCODE/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [1905-count-sub-islands](https://github.com/shaszzwat/LEETCODE/tree/main/1905-count-sub-islands/) | Medium |
