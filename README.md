@@ -95,6 +95,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/shaszzwat/LEETCODE/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/shaszzwat/LEETCODE/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2280-minimum-lines-to-represent-a-line-chart](https://github.com/shaszzwat/LEETCODE/tree/main/2280-minimum-lines-to-represent-a-line-chart/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/shaszzwat/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2344-minimum-deletions-to-make-array-divisible](https://github.com/shaszzwat/LEETCODE/tree/main/2344-minimum-deletions-to-make-array-divisible/) | Hard |
 | [2348-number-of-zero-filled-subarrays](https://github.com/shaszzwat/LEETCODE/tree/main/2348-number-of-zero-filled-subarrays/) | Medium |
 | [2352-equal-row-and-column-pairs](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2352-equal-row-and-column-pairs/) | Medium |
@@ -182,6 +183,7 @@
 | [1930-unique-length-3-palindromic-subsequences](https://github.com/shaszzwat/LEETCODE/tree/main/1930-unique-length-3-palindromic-subsequences/) | Medium |
 | [1980-find-unique-binary-string](https://github.com/shaszzwat/LEETCODE/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/shaszzwat/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2352-equal-row-and-column-pairs/) | Medium |
 | [2537-count-the-number-of-good-subarrays](https://github.com/shaszzwat/LEETCODE/tree/main/2537-count-the-number-of-good-subarrays/) | Medium |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/shaszzwat/LEETCODE/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
@@ -568,6 +570,7 @@
 | [1980-find-unique-binary-string](https://github.com/shaszzwat/LEETCODE/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shaszzwat/LEETCODE/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
+| [2301-match-substring-after-replacement](https://github.com/shaszzwat/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/shaszzwat/LEETCODE/tree/main/2409-count-days-spent-together/) | Easy |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2575-find-the-divisibility-array-of-a-string/) | Medium |
 | [2844-minimum-operations-to-make-a-special-number](https://github.com/shaszzwat/LEETCODE/tree/main/2844-minimum-operations-to-make-a-special-number/) | Medium |
@@ -955,4 +958,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/shaszzwat/LEETCODE/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2301-match-substring-after-replacement](https://github.com/shaszzwat/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
 <!---LeetCode Topics End-->
