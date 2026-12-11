@@ -19,8 +19,7 @@ public:
             else{
                 ans.push_back({s,w});
             }
-            s="";
-            w="";
+            
             i--;
             
         }
