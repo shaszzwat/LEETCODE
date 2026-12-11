@@ -597,6 +597,7 @@
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/shaszzwat/LEETCODE/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/shaszzwat/LEETCODE/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3983-subsequence-after-one-replacement](https://github.com/shaszzwat/LEETCODE/tree/main/3983-subsequence-after-one-replacement/) | Medium |
+| [4106-find-mismatched-segments-between-two-strings](https://github.com/shaszzwat/LEETCODE/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
