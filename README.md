@@ -568,6 +568,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/shaszzwat/LEETCODE/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0539-minimum-time-difference](https://github.com/shaszzwat/LEETCODE/tree/main/0539-minimum-time-difference/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/shaszzwat/LEETCODE/tree/main/0678-valid-parenthesis-string/) | Medium |
+| [0686-repeated-string-match](https://github.com/shaszzwat/LEETCODE/tree/main/0686-repeated-string-match/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/shaszzwat/LEETCODE/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0767-reorganize-string](https://github.com/shaszzwat/LEETCODE/tree/main/0767-reorganize-string/) | Medium |
 | [0791-custom-sort-string](https://github.com/shaszzwat/LEETCODE/tree/main/0791-custom-sort-string/) | Medium |
@@ -993,5 +994,18 @@
 ## String Matching
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0686-repeated-string-match](https://github.com/shaszzwat/LEETCODE/tree/main/0686-repeated-string-match/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/shaszzwat/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Z Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0686-repeated-string-match](https://github.com/shaszzwat/LEETCODE/tree/main/0686-repeated-string-match/) | Medium |
+## Knuth–Morris–Pratt Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0686-repeated-string-match](https://github.com/shaszzwat/LEETCODE/tree/main/0686-repeated-string-match/) | Medium |
+## Boyer–Moore String-Search Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0686-repeated-string-match](https://github.com/shaszzwat/LEETCODE/tree/main/0686-repeated-string-match/) | Medium |
 <!---LeetCode Topics End-->
