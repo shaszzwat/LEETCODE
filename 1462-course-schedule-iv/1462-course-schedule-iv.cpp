@@ -12,9 +12,10 @@ public:
             
             queue<int>q;
             q.push(queries[i][0]);
+            visited[queries[i][0]]=1;
             while(!q.empty()){
                 int node=q.front();
-                visited[node]=1;
+                
                 q.pop();
                 for(auto it:adj[node]){
                     if(it==queries[i][1]){
@@ -22,6 +23,7 @@ public:
                     }
                     if(visited[it]==-1){
                         q.push(it);
+                        visited[it]=1;
                     }
                 }
 
