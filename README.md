@@ -651,6 +651,7 @@
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/shaszzwat/LEETCODE/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/shaszzwat/LEETCODE/tree/main/0987-vertical-order-traversal-of-a-binary-tree/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/shaszzwat/LEETCODE/tree/main/1254-number-of-closed-islands/) | Medium |
+| [1462-course-schedule-iv](https://github.com/shaszzwat/LEETCODE/tree/main/1462-course-schedule-iv/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/shaszzwat/LEETCODE/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [1905-count-sub-islands](https://github.com/shaszzwat/LEETCODE/tree/main/1905-count-sub-islands/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -762,6 +763,7 @@
 | [1254-number-of-closed-islands](https://github.com/shaszzwat/LEETCODE/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/shaszzwat/LEETCODE/tree/main/1293-shortest-path-in-a-grid-with-obstacles-elimination/) | Hard |
 | [1298-maximum-candies-you-can-get-from-boxes](https://github.com/shaszzwat/LEETCODE/tree/main/1298-maximum-candies-you-can-get-from-boxes/) | Hard |
+| [1462-course-schedule-iv](https://github.com/shaszzwat/LEETCODE/tree/main/1462-course-schedule-iv/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/shaszzwat/LEETCODE/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [1654-minimum-jumps-to-reach-home](https://github.com/shaszzwat/LEETCODE/tree/main/1654-minimum-jumps-to-reach-home/) | Medium |
 | [1905-count-sub-islands](https://github.com/shaszzwat/LEETCODE/tree/main/1905-count-sub-islands/) | Medium |
@@ -790,6 +792,7 @@
 | [0787-cheapest-flights-within-k-stops](https://github.com/shaszzwat/LEETCODE/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/shaszzwat/LEETCODE/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [1298-maximum-candies-you-can-get-from-boxes](https://github.com/shaszzwat/LEETCODE/tree/main/1298-maximum-candies-you-can-get-from-boxes/) | Hard |
+| [1462-course-schedule-iv](https://github.com/shaszzwat/LEETCODE/tree/main/1462-course-schedule-iv/) | Medium |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/shaszzwat/LEETCODE/tree/main/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | Medium |
 | [1514-path-with-maximum-probability](https://github.com/shaszzwat/LEETCODE/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
@@ -810,6 +813,7 @@
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1462-course-schedule-iv](https://github.com/shaszzwat/LEETCODE/tree/main/1462-course-schedule-iv/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Hard/3620-network-recovery-pathways/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
