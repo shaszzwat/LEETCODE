@@ -57,6 +57,7 @@
 | [1094-car-pooling](https://github.com/shaszzwat/LEETCODE/tree/main/1094-car-pooling/) | Medium |
 | [1095-find-in-mountain-array](https://github.com/shaszzwat/LEETCODE/tree/main/1095-find-in-mountain-array/) | Hard |
 | [1140-stone-game-ii](https://github.com/shaszzwat/LEETCODE/tree/main/1140-stone-game-ii/) | Medium |
+| [1144-decrease-elements-to-make-array-zigzag](https://github.com/shaszzwat/LEETCODE/tree/main/1144-decrease-elements-to-make-array-zigzag/) | Medium |
 | [1162-as-far-from-land-as-possible](https://github.com/shaszzwat/LEETCODE/tree/main/1162-as-far-from-land-as-possible/) | Medium |
 | [1235-maximum-profit-in-job-scheduling](https://github.com/shaszzwat/LEETCODE/tree/main/1235-maximum-profit-in-job-scheduling/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/shaszzwat/LEETCODE/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -345,6 +346,7 @@
 | [1007-minimum-domino-rotations-for-equal-row](https://github.com/shaszzwat/LEETCODE/tree/main/1007-minimum-domino-rotations-for-equal-row/) | Medium |
 | [1029-two-city-scheduling](https://github.com/shaszzwat/LEETCODE/tree/main/1029-two-city-scheduling/) | Medium |
 | [1090-largest-values-from-labels](https://github.com/shaszzwat/LEETCODE/tree/main/1090-largest-values-from-labels/) | Medium |
+| [1144-decrease-elements-to-make-array-zigzag](https://github.com/shaszzwat/LEETCODE/tree/main/1144-decrease-elements-to-make-array-zigzag/) | Medium |
 | [1386-cinema-seat-allocation](https://github.com/shaszzwat/LEETCODE/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/shaszzwat/LEETCODE/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/shaszzwat/LEETCODE/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
