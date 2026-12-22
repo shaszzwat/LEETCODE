@@ -474,6 +474,7 @@
 | [2376-count-special-integers](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Hard/2376-count-special-integers/) | Hard |
 | [2396-strictly-palindromic-number](https://github.com/shaszzwat/LEETCODE/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2409-count-days-spent-together](https://github.com/shaszzwat/LEETCODE/tree/main/2409-count-days-spent-together/) | Easy |
+| [2443-sum-of-number-and-its-reverse](https://github.com/shaszzwat/LEETCODE/tree/main/2443-sum-of-number-and-its-reverse/) | Medium |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/shaszzwat/LEETCODE/tree/main/2470-number-of-subarrays-with-lcm-equal-to-k/) | Medium |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2575-find-the-divisibility-array-of-a-string/) | Medium |
 | [2761-prime-pairs-with-target-sum](https://github.com/shaszzwat/LEETCODE/tree/main/2761-prime-pairs-with-target-sum/) | Medium |
@@ -721,6 +722,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1291-sequential-digits](https://github.com/shaszzwat/LEETCODE/tree/main/1291-sequential-digits/) | Medium |
+| [2443-sum-of-number-and-its-reverse](https://github.com/shaszzwat/LEETCODE/tree/main/2443-sum-of-number-and-its-reverse/) | Medium |
 | [2761-prime-pairs-with-target-sum](https://github.com/shaszzwat/LEETCODE/tree/main/2761-prime-pairs-with-target-sum/) | Medium |
 | [2844-minimum-operations-to-make-a-special-number](https://github.com/shaszzwat/LEETCODE/tree/main/2844-minimum-operations-to-make-a-special-number/) | Medium |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/3020-find-the-maximum-number-of-elements-in-subset/) | Medium |
