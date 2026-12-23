@@ -199,6 +199,7 @@
 | [1980-find-unique-binary-string](https://github.com/shaszzwat/LEETCODE/tree/main/1980-find-unique-binary-string/) | Medium |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/shaszzwat/LEETCODE/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/shaszzwat/LEETCODE/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/shaszzwat/LEETCODE/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/shaszzwat/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2352-equal-row-and-column-pairs](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2352-equal-row-and-column-pairs/) | Medium |
@@ -251,6 +252,7 @@
 | [1799-maximize-score-after-n-operations](https://github.com/shaszzwat/LEETCODE/tree/main/1799-maximize-score-after-n-operations/) | Hard |
 | [1955-count-number-of-special-subsequences](https://github.com/shaszzwat/LEETCODE/tree/main/1955-count-number-of-special-subsequences/) | Hard |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shaszzwat/LEETCODE/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/shaszzwat/LEETCODE/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2376-count-special-integers](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Hard/2376-count-special-integers/) | Hard |
 | [2957-remove-adjacent-almost-equal-characters](https://github.com/shaszzwat/LEETCODE/tree/main/2957-remove-adjacent-almost-equal-characters/) | Medium |
 | [2998-minimum-number-of-operations-to-make-x-and-y-equal](https://github.com/shaszzwat/LEETCODE/tree/main/2998-minimum-number-of-operations-to-make-x-and-y-equal/) | Medium |
@@ -620,6 +622,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/shaszzwat/LEETCODE/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shaszzwat/LEETCODE/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/shaszzwat/LEETCODE/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/shaszzwat/LEETCODE/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/shaszzwat/LEETCODE/tree/main/2409-count-days-spent-together/) | Easy |
 | [2575-find-the-divisibility-array-of-a-string](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/2575-find-the-divisibility-array-of-a-string/) | Medium |
