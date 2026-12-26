@@ -159,6 +159,7 @@
 | [3804-number-of-centered-subarrays](https://github.com/shaszzwat/LEETCODE/tree/main/3804-number-of-centered-subarrays/) | Medium |
 | [3818-minimum-prefix-removal-to-make-array-strictly-increasing](https://github.com/shaszzwat/LEETCODE/tree/main/3818-minimum-prefix-removal-to-make-array-strictly-increasing/) | Medium |
 | [3840-house-robber-v](https://github.com/shaszzwat/LEETCODE/tree/main/3840-house-robber-v/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/shaszzwat/LEETCODE/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/shaszzwat/LEETCODE/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -222,6 +223,7 @@
 | [3760-maximum-substrings-with-distinct-start](https://github.com/shaszzwat/LEETCODE/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3779-minimum-number-of-operations-to-have-distinct-elements](https://github.com/shaszzwat/LEETCODE/tree/main/3779-minimum-number-of-operations-to-have-distinct-elements/) | Medium |
 | [3804-number-of-centered-subarrays](https://github.com/shaszzwat/LEETCODE/tree/main/3804-number-of-centered-subarrays/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/shaszzwat/LEETCODE/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -439,6 +441,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shaszzwat/LEETCODE/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shaszzwat/LEETCODE/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shaszzwat/LEETCODE/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/shaszzwat/LEETCODE/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/shaszzwat/LEETCODE/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -513,6 +516,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/shaszzwat/LEETCODE/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3179-find-the-n-th-value-after-k-seconds](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/3179-find-the-n-th-value-after-k-seconds/) | Medium |
 | [3360-stone-removal-game](https://github.com/shaszzwat/LEETCODE/tree/main/3360-stone-removal-game/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/shaszzwat/LEETCODE/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/shaszzwat/LEETCODE/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
