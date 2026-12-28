@@ -161,6 +161,7 @@
 | [3840-house-robber-v](https://github.com/shaszzwat/LEETCODE/tree/main/3840-house-robber-v/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/shaszzwat/LEETCODE/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/shaszzwat/LEETCODE/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/shaszzwat/LEETCODE/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -290,6 +291,7 @@
 | [3737-count-subarrays-with-majority-element-i](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Medium/3737-count-subarrays-with-majority-element-i/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/shaszzwat/LEETCODE/tree/main/LeetCode/Hard/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/shaszzwat/LEETCODE/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/shaszzwat/LEETCODE/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
